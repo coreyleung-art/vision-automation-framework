@@ -1,0 +1,1 @@
+FROM python:3.10-slim\n\nWORKDIR /app\n\nRUN pip install flask requests -i https://pypi.tuna.tsinghua.edu.cn/simple\n\nCOPY mock_feishu_api.py /app/\n\nEXPOSE 5000\n\nCMD [\"python\", \"mock_feishu_api.py\"]\n

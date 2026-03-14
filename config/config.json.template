@@ -1,0 +1,1 @@
+{\n    "device_id": "输入你的设备号(通过 adb devices 获取，例如 RKQ1.200826.002)",\n    "feishu": {\n        "app_id": "飞书应用的 App ID (cli_开头)",\n        "app_secret": "飞书应用的 App Secret",\n        "app_token": "多维表格的 app_token",\n        "table_id": "多维表格的 table_id"\n    },\n    "template_dir": "templates/huawu",\n    "log_level": "INFO",\n    "max_retries": 3,\n    "retry_delay": 2\n}\n

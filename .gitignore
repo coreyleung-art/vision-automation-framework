@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n*.egg-info/\nvenv/\nENV/\nenv/\n.vscode/\n.idea/\nconfig.json\nlogs/\n*.log\ndata/\noutput/\ntemplates/huawu/*.png\ntemplates/meituan/*.png\ntemplates/taobao/*.png\ntemplates/alibaba/*.png\n.DS_Store\n*.swp\n*.swo\n
